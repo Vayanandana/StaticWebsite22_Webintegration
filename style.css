@@ -1,0 +1,89 @@
+.animalPage-bg-container {
+    background-color:black;
+    height: 100vh;
+}
+.image {
+    height:190px;
+    width:160px;
+    margin:2px;
+    margin-bottom:10px;
+}
+.card1 {
+    margin:10px;
+}
+/* turtles Details Page */
+.Turtles-bg-container {
+    background-image:url("https://assets.ccbp.in/frontend/static-website/animals-turtle-bg.png");
+    height:100vh;
+    width:100vw;
+    background-size:cover;
+}
+.cards {
+    padding:15px;
+}
+
+.text1 {
+    color:white;
+}
+.text2 {
+    color:white;
+    font-family:"Roboto";
+    font-size:25px;
+}
+/* Raccoon Details Page */
+.Raccoon-bg-container {
+    background-image:url("https://assets.ccbp.in/frontend/static-website/animals-raccoon-bg.png");
+    height:100vh;
+    width:100vw;
+    background-size:cover;
+}
+.cards {
+    padding:15px;
+}
+
+.text1 {
+    color:white;
+}
+.text2 {
+    color:white;
+    font-family:"Roboto";
+    font-size:25px;
+}
+/* Kangaroos Details Page */
+.Kangaroos-bg-container {
+    background-image:url("https://assets.ccbp.in/frontend/static-website/animals-kangaroo-bg.png");
+    height:100vh;
+    width:100vw;
+    background-size:cover;
+}
+.cards {
+    padding:15px;
+}
+
+.text1 {
+    color:white;
+}
+.text2 {
+    color:white;
+    font-family:"Roboto";
+    font-size:25px;
+}
+/* Lions Details Page */
+.Lions-bg-container {
+    background-image:url("https://assets.ccbp.in/frontend/static-website/animals-lion-bg.png");
+    height:100vh;
+    width:100vw;
+    background-size:cover;
+}
+.cards {
+    padding:15px;
+}
+
+.text1 {
+    color:white;
+}
+.text2 {
+    color:white;
+    font-family:"Roboto";
+    font-size:25px;
+}
